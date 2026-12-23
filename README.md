@@ -1,11 +1,7 @@
-> [!CAUTION]
-> ## WARNING: THIS PORT WAS WRITTEN WITH AI
->
-> **Fully vibecoded with Claude and DeepSeek, directed and tested by LeZergan.**
->
-> It has not had a complete playthrough. Expect unexpected bugs.
-
 # Angry Birds Space — PS Vita
+
+> [!NOTE]
+> Vibecoded with Claude, directed and tested by LeZergan. You may run into a few bugs.
 
 Unofficial PS Vita loader for the Android version of *Angry Birds Space*.
 
