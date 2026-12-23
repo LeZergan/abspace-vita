@@ -1,0 +1,35 @@
+name: Crash or gameplay problem
+description: Report a problem from a physical Vita.
+title: "[Vita] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Release
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: World, level or menu
+      placeholder: Cold Cuts, level 5
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: What happened?
+      description: What you did just before, what you expected, and whether it happens every time.
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Vita setup
+      description: Console model, firmware and any performance plugins.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs
+      description: Attach ux0:data/abspace/error.log if there is one, and any new psp2core file from ux0:data/. Do not upload the APK.

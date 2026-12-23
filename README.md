@@ -1,86 +1,83 @@
-# Angry Birds Space for PS Vita
+> [!CAUTION]
+> ## WARNING: THIS PORT WAS WRITTEN WITH AI
+>
+> **Fully vibecoded with Claude and DeepSeek, directed and tested by LeZergan.**
+>
+> It has not had a complete playthrough. Expect unexpected bugs.
 
-A port of the Android version of Angry Birds Space (2.2.14) to the PlayStation Vita. It runs the
-game's own code natively on the Vita, reading everything from your copy of the APK.
+# Angry Birds Space — PS Vita
 
-**The game is not included.** You need your own Angry Birds Space 2.2.14 APK.
+Unofficial PS Vita loader for the Android version of *Angry Birds Space*.
+
+[Download](../../releases/latest) — [Setup](#setup) — [Report a problem](../../issues/new?template=bug-report.yml)
+
+| | |
+| :-- | :-- |
+| Current release | 1.0.0 |
+| Supported Android version | 2.2.14 |
+| Data path | `ux0:data/abspace` |
+| Licence | [LGPL-3.0](COPYING.LESSER) |
+
+No Android game files are included. You must supply your own APK.
 
 ## Features
 
-- 60 fps in nearly every level, at low clocks to save the battery (CPU 333 MHz, GPU 111 MHz)
-- Full button and stick controls, with the matching button shown on everything you can press
-- Touch controls as on a phone
-- LiveArea page whose pictures are shortcuts: continue, a random level, the next boss, the map, the ice world
-- No ads, no links to social networks; everything in the shop is free
-- Follows the console's language: English, Japanese, Simplified Chinese, German, French, Spanish,
-  Italian, Portuguese, Brazilian Portuguese, Polish and Russian
+- 60 FPS in nearly every level at low clocks (CPU 333 MHz, GPU 111 MHz)
+- Buttons, sticks and touch, with button icons on screen
+- LiveArea pictures that jump straight into the game
+- No ads, free shop, 11 languages
 
-## Install
+## Requirements
 
-You need a Vita with HENkaku or h-encore and two common plugins:
+| Component | Location | Notes |
+| :-- | :-- | :-- |
+| [VitaShell](https://github.com/TheOfficialFloW/VitaShell/releases) | — | Used to install the VPK and copy the APK |
+| [kubridge](https://github.com/bythos14/kubridge/releases) | `*KERNEL` | Required; reboot after installing |
+| `libshacccg.suprx` | `ur0:data/` | [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D/releases) can install it |
 
-- [kubridge](https://github.com/bythos14/kubridge/releases): put `kubridge.skprx` in `ur0:tai/`,
-  add it under `*KERNEL` in `ur0:tai/config.txt`, and reboot
-- `libshacccg.suprx`: run [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D) once
+## Setup
 
-Then:
-
-1. Install the VPK from the [releases](../../releases) with VitaShell.
+1. Install `angry_birds_space_vita.vpk` with VitaShell.
 2. Copy your APK into `ux0:data/abspace/`. Any file name works.
-3. Start the game.
-
-The first start takes a little longer. Progress is saved in `ux0:data/abspace/save/`.
+3. Launch the game. The first boot takes a little longer.
 
 ## Controls
 
-| Input | In menus | In a level |
-|---|---|---|
-| Touch | As on a phone | As on a phone, with two-finger zoom |
-| Cross | The button that shows the Cross icon | Hold to grab the bird, release to fire; in flight, the bird's special move |
-| Left stick | Next button or level | Aim while Cross is held |
-| D-pad | Same as the left stick | Up opens the power row; Left, Down and Right use the powers; fine aiming while Cross is held |
-| Circle | Back | Pause |
-| Triangle / Square | As shown on screen | Mighty Eagle / Wingman |
-| L / R | Turn pages | Zoom |
-| Right stick | Pointer | Zoom |
-| Start | Back to the game | Pause |
+Every button on screen shows which Vita button presses it.
 
-If your console confirms with Circle, Cross and Circle are swapped.
+| Input | In a level |
+| :-- | :-- |
+| Cross + left stick | Grab and aim the bird; release Cross to fire |
+| Cross in flight | Special move |
+| L / R | Zoom |
+| D-pad | Up opens the powers; Left, Down and Right use them |
+| Triangle / Square | Mighty Eagle / Wingman |
+| Start | Pause |
 
 ## Known issues
 
-- The heaviest Danger Zone level measured drops to about 59 fps.
-- There are no online features, so no cloud saves.
-- The translations have not been checked by native speakers. They are in
-  [`source/vita/lang`](source/vita/lang), and corrections are welcome.
-- Pictures with text, such as the planets' signs, are only translated where the game does it.
+- The heaviest Danger Zone level drops to about 59 FPS.
+- No cloud saves.
+- Translations have not been checked by native speakers.
 
-If something goes wrong, an `error.log` appears in `ux0:data/abspace/`. Please attach it to your
-report, along with any new `psp2core` file from `ux0:data/`.
+If something breaks, attach `ux0:data/abspace/error.log` (if there is one) and any new
+`psp2core` file from `ux0:data/` to a [bug report](../../issues/new?template=bug-report.yml).
 
-## Building
+## Building from source
 
-See [docs/BUILDING.md](docs/BUILDING.md).
+Requires the softfp VitaSDK. See the [build guide](docs/BUILDING.md).
 
 ## Credits
 
-- **LeZergan**: this port
-- [TheFloW](https://github.com/TheOfficialFloW): the original Android so-loader
-- [Rinnegatamante](https://github.com/Rinnegatamante): [vitaGL](https://github.com/Rinnegatamante/vitaGL),
-  [so_util](https://github.com/Rinnegatamante/so_util) and vitaShaRK
-- [Volodymyr Atamanenko](https://github.com/v-atamanenko): [SoLoBoP](https://github.com/v-atamanenko/soloader-boilerplate),
-  which this port is built on, and [FalsoJNI](https://github.com/v-atamanenko/FalsoJNI)
-- [Ellie J Turner](https://github.com/elliencode), [memory-hunter](https://github.com/memory-hunter),
-  [fgsfds](https://github.com/fgsfds) and GrapheneCt: SoLoBoP and FalsoNDK
-- [bythos14](https://github.com/bythos14): kubridge
-- Doug Lea: dlmalloc; Brad Conte: SHA-1
+- Andy "TheFloW" Nguyen — `.so` loader groundwork, so_util, fios
+- Rinnegatamante — vitaGL, vitaShaRK, so_util
+- Volodymyr Atamanenko — soloader-boilerplate and FalsoJNI
+- Ellie J Turner, memory-hunter, fgsfds, GrapheneCt — boilerplate and runtime work
+- bythos14 — kubridge
+- Doug Lea — dlmalloc; Brad Conte — SHA-1; Michael G Schwern — time conversion; the VitaSDK team
+- Rovio Entertainment — game, artwork and IP; not affiliated
 
-## License
+## Licence
 
-GNU Lesser General Public License, version 3 or later, the same as vitaGL: see
-[COPYING.LESSER](COPYING.LESSER) and [COPYING](COPYING). Parts from SoLoBoP and the original
-so-loader remain under the [MIT license](LICENSE.MIT); the libraries in `lib` keep their own.
-
-Angry Birds, its characters and the artwork on the LiveArea page belong to Rovio Entertainment.
-They are not covered by this license. This is an unofficial fan project, not affiliated with or
-endorsed by Rovio or Sony.
+Copyright © 2026 LeZergan. Licensed under the [GNU LGPL v3.0 or later](COPYING.LESSER).
+Inherited parts keep their own notices ([MIT](LICENSE.MIT)). Rovio's artwork is not covered.
