@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<livearea style="a3" format-ver="01.00" content-rev="1">
+	<livearea-background><image>bg0.png</image></livearea-background>
+	<gate><startup-image>startup.png</startup-image></gate>
+	<frame id="frame1"><liveitem><image align="center" valign="center" width="253" height="189" x="-1" y="2" origin="frame">frame1.png</image><target>psla:-continue</target></liveitem></frame>
+	<frame id="frame3"><liveitem><image align="center" valign="center" width="251" height="211" x="2" y="-3" origin="frame">frame3.png</image><target>psla:-surprise</target></liveitem></frame>
+	<frame id="frame4"><liveitem><image align="center" valign="center" width="133" height="98" x="27" y="28" origin="frame">frame4.png</image><target>psla:-map</target></liveitem></frame>
+	<frame id="frame2"><liveitem><image align="center" valign="center" width="260" height="200" x="26" y="-2" origin="frame">frame2.png</image><target>psla:-boss</target></liveitem></frame>
+	<frame id="frame5"><liveitem><image align="center" valign="center" width="260" height="210" x="-28" y="4" origin="frame">frame5.png</image><target>psla:-ice</target></liveitem></frame>
+</livearea>
+

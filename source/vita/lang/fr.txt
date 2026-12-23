@@ -1,0 +1,198 @@
+Niveau réussi !
+Niveau raté !
+Score
+Record
+Veux-tu vraiment quitter le jeu ?
+Beak Impact partie 2 débloquée !
+Veux-tu voir l'histoire en entier ?
+Veux-tu lire le contrat de licence ?
+Veux-tu lire la politique de confidentialité ?
+Veux-tu en savoir plus sur la protection des océans et les OceanElders ?
+Partie 1 parfaite !
+Partie 2 parfaite !
+Partie 1 emplumée !
+Partie 2 emplumée !
+Tu as atteint le score d'aigle maximal dans cette partie de l'épisode !
+Record
+Record avec bonus
+Destruction totale - trois étoiles à tous les niveaux !
+Bravo, tu as terminé tous les épisodes !\nEssaie maintenant d'obtenir trois étoiles d'or et le score d'aigle maximal à tous les niveaux !
+Bravo, tu as terminé tous les épisodes !\nEssaie maintenant d'obtenir trois étoiles d'or à tous les niveaux !
+Félicitations !
+Épisode parfait !
+Toutes les plumes !
+Tu as atteint le score d'aigle maximal dans cet épisode !
+Récolte toutes les étoiles de cette page pour ouvrir le niveau bonus !
+Récolte toutes les étoiles de cet épisode pour ouvrir le niveau bonus !
+Récolte toutes les plumes de cet épisode pour ouvrir le niveau bonus !
+Record d'aigle :
+Score d'aigle :
+Envie d'un vrai défi ? Entre dans la DANGER ZONE ! 30 niveaux de folie !
+Pas le temps de viser 3 étoiles ? Débloque tout de suite la partie 2 de Beak Impact !
+Aigles de l'espace gagnés !
+Aigles de l'espace et bonus gagnés !
+Obtiens 3 étoiles à tous les niveaux de la partie 1 de Beak Impact pour débloquer la partie 2 !
+Ou débloque la partie 2 tout de suite et profite de 20 niveaux de plus !
+Œuf de l'espace
+Nuée d'oiseaux
+Gonfle-cochon
+Aigle de l'espace
+Coincé ?
+Utiliser
+Veux-tu vraiment laisser passer cette offre unique ?
+Gonfle quelques cochons de l'espace !
+Lâche la nuée !
+Déchaîne un trou noir !
+DÉBLOQUÉ
+Pas le temps de viser 3 étoiles ? Débloque MAINTENANT tous les niveaux du monde miroir !
+Missions du jour
+Pour débloquer le niveau $LEVEL_NR de Brass Hogs :
+Prochaine récompense :
+Missions accomplies :
+Accomplis des missions pour débloquer !
+Danger Zone débloquée !
+Tout le monde miroir est débloqué !
+Tu peux maintenant entrer dans le monde miroir et jouer à des versions encore plus corsées des niveaux que tu as finis avec trois étoiles !
+Accomplis les missions du jour pour débloquer des niveaux de Brass Hogs !
+Accomplis les missions du jour !
+Accomplis les missions du jour pour gagner des aigles de l'espace !
+Tu auras 3 missions à accomplir par jour
+Supprimer cette mission ? Tu en auras une nouvelle dans 30 minutes.
+Obtiens 3 étoiles au niveau correspondant pour débloquer sa version miroir !
+Trouve une autre dimension !
+Termine les tutoriels des bonus dans la boutique !
+Termine le niveau $LEVEL_NR de $EPISODE_NAME
+Termine le niveau $LEVEL_NR de $EPISODE_NAME dans le monde miroir !
+Obtiens 3 étoiles au niveau $LEVEL_NR de $EPISODE_NAME
+3 étoiles au niveau miroir $LEVEL_NR de $EPISODE_NAME !
+Bats le boss de $EPISODE_NAME
+Gagne la plume du niveau $LEVEL_NR de $EPISODE_NAME
+Termine tous les niveaux de $EPISODE_NAME
+Obtiens trois étoiles à tous les niveaux de $EPISODE_NAME
+Bats ton score au niveau $LEVEL_NR de $EPISODE_NAME
+Bats ton score au niveau miroir $LEVEL_NR de $EPISODE_NAME !
+Trouve $BONUS_LEVEL_NAME dans $EPISODE_NAME
+Détruis
+Éclate
+Pulvérise
+Plonge
+Congèle
+Transforme
+Active
+blocs de bois
+blocs de verre
+blocs de pierre
+blocs
+cochons
+bouteilles de gaz
+planètes de cristal
+pop-corns
+fois
+Prendre
+Ta récompense du jour !
+Le monde miroir est trop sombre ? Rends-le plus lumineux ! (Peut aussi rendre le jeu plus fluide)
+La sonde New Horizons approche de Pluton
+New Horizons a atteint Pluton
+Aide Pluton à redevenir une planète !
+Merci d'avoir ramené Pluton dans le Système solaire !
+Total des voix pour Pluton :
+En savoir plus
+Touche pour Pluton !
+Vote pour Pluton
+Résultats
+J
+H
+M
+S
+Pluton atteinte
+Bienvenue :
+MERCURE
+VÉNUS
+TERRE
+LUNE
+MARS
+CEINTURE D'ASTÉROÏDES
+SATURNE
+JUPITER
+URANUS
+NEPTUNE
+PLUTON
+EUROPE
+COMÈTE
+En savoir plus ? Sujet : %
+À débloquer en jouant : %
+Sur Mercure, les températures vont du froid glacial à la chaleur torride
+Mercure a des rides longues de plusieurs centaines de kilomètres
+Mercure est la plus petite planète du Système solaire et la plus proche du Soleil
+Comme la Terre, Mercure a un champ magnétique, mais pas Mars ni Vénus
+Certaines régions de Mercure ne sont jamais chauffées par le Soleil
+Vénus est la planète la plus chaude de notre Système solaire
+Vénus est à peine plus petite que la Terre
+Vénus est la planète la plus brillante du Système solaire : on la voit même en plein jour
+Vénus est couverte de nuages et ses pluies acides sont extrêmement corrosives
+La pression sur Vénus est la même qu'à un kilomètre sous l'océan
+La Terre est le seul endroit connu où il y a de la vie
+70 % de la surface de la Terre est couverte d'eau
+Sans la tectonique des plaques, la Terre serait en surchauffe
+Si le Soleil était grand comme une porte, la Terre serait grande comme une pièce de monnaie
+La Terre a un puissant champ magnétique. Il nous protège des vents solaires
+Neil Armstrong a été le premier homme à marcher sur la Lune
+Des astronautes retourneront peut-être sur la Lune pour y bâtir une station permanente
+Il n'y a aucun bruit sur la Lune, car elle n'a pas d'atmosphère
+Sur Terre, les marées sont causées par la Lune
+Sur la Lune, un adulte pèse autant qu'un enfant de trois ans sur Terre
+Phobos et Deimos, les lunes de Mars, ont un peu la forme de pommes de terre
+Sur Mars, il y a de l'eau sous forme de glace dans le sous-sol
+Vu de Mars, le Soleil paraît environ deux fois plus petit que vu de la Terre
+Mars possède la plus haute montagne du Système solaire : Olympus Mons
+Aujourd'hui, la vie telle que nous la connaissons est impossible à la surface de Mars
+La ceinture d'astéroïdes contient des milliards et des milliards d'astéroïdes
+Les astéroïdes sont de petits rochers sans air, trop petits pour être des planètes
+La plupart des astéroïdes forment un immense anneau entre Mars et Jupiter
+Cérès, autrefois prise pour un astéroïde, est aujourd'hui une planète naine
+Tous les astéroïdes réunis formeraient une boule plus petite que la Lune
+La gravité sur Jupiter est environ deux fois et demie celle de la Terre
+La Grande Tache rouge de Jupiter est une énorme tempête vieille de près de 350 ans
+Une journée sur Jupiter ne dure que 9 heures et 55 minutes
+Ganymède, une lune de Jupiter, est plus grande que Mercure
+Jupiter est la planète la plus grande et la plus lourde du Système solaire
+Il y a plus d'eau sur Europe que sur la Terre
+Europe est une lune couverte de glace qui tourne autour de Jupiter
+Une journée sur Europe dure environ 3,5 jours terrestres
+Europe a une atmosphère d'oxygène très fine - bien trop fine pour respirer
+Grâce à ses océans, Europe est l'un des endroits où l'on a le plus de chances de trouver la vie
+Les anneaux de Saturne sont surtout faits de morceaux de glace
+Saturne est moins dense que l'eau. Elle pourrait flotter !
+Saturne est si énorme qu'elle pourrait contenir plus de 760 Terres
+Saturne a 53 lunes et de petites mini-lunes - toutes gelées
+Les astronomes pensent que Titan, une lune de Saturne, pourrait abriter la vie
+Uranus tourne à l'horizontale : elle est couchée sur le côté
+Uranus a été la première planète découverte au télescope, en 1781
+Uranus est l'une des deux géantes de glace et a 27 lunes connues
+Uranus fait le tour du Soleil en 84 années terrestres
+Selon les astronomes, Uranus a basculé après avoir heurté un très gros objet
+La surface de Neptune est comme de la gelée. On s'y enfoncerait
+Les vents de Neptune sont quatre fois plus forts que n'importe quel ouragan sur Terre
+Neptune n'a été visitée qu'une seule fois - par Voyager 2 en 1989
+L'endroit le plus froid du Système solaire est Triton, une lune de Neptune. Brrr
+Neptune a été découverte par le calcul plutôt que par l'observation
+Pluton est plus petite que la Lune
+La gravité de Charon, la lune de Pluton, agit sur son orbite : c'est un système double
+C'est une écolière de onze ans d'Oxford, en Angleterre, qui a donné son nom à Pluton
+En 2006, Pluton est passée de planète à planète naine
+Près du Soleil, Pluton a une atmosphère. Plus loin, elle gèle
+La queue d'une comète est toujours à l'opposé du Soleil
+Les comètes viennent de deux endroits : la ceinture de Kuiper et le nuage d'Oort
+On ne voit la comète de Halley que tous les 76 ans. Ne la rate pas la prochaine fois !
+Près du Soleil, une comète perd de la masse et finit par se briser
+L'orbite des comètes est généralement elliptique
+La Station spatiale internationale (ISS) : laboratoire, observatoire et usine dans l'espace
+L'ISS est un port spatial pour de futures missions vers la Lune, Mars et au-delà
+La station spatiale est grande comme un terrain de football
+Un satellite est un objet qui tourne autour d'un autre objet
+180 personnes ont déjà séjourné à bord de l'ISS
+New Horizons étudiera Pluton et ses lunes pendant cinq mois à partir de l'été 2015
+New Horizons est 100 fois plus rapide qu'un avion de ligne
+New Horizons ira ensuite étudier les mini-mondes glacés de la ceinture de Kuiper
+Aller sur Pluton équivaut à presque 32 voyages entre la Terre et le Soleil
+New Horizons utilisera la gravité de Pluton pour prendre de l'élan vers la ceinture de Kuiper

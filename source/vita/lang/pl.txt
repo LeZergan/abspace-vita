@@ -1,0 +1,198 @@
+Wygrana!
+Nie udało się!
+Wynik
+Rekord
+Na pewno chcesz wyjść z gry?
+Beak Impact, część 2 odblokowana!
+Chcesz zobaczyć całą historię?
+Chcesz przeczytać umowę licencyjną?
+Chcesz przeczytać politykę prywatności?
+Chcesz dowiedzieć się więcej o ochronie oceanów i OceanElders?
+Część 1 na medal!
+Część 2 na medal!
+Część 1: pióra!
+Część 2: pióra!
+Masz już maksymalny orli wynik w tej części epizodu!
+Rekord
+Rekord z dopalaczem
+Totalna demolka - trzy gwiazdki na wszystkich poziomach!
+Gratulacje, wszystkie epizody ukończone!\nTeraz zdobądź trzy złote gwiazdki i maksymalny orli wynik na wszystkich poziomach!
+Gratulacje, wszystkie epizody ukończone!\nTeraz zdobądź trzy złote gwiazdki na wszystkich poziomach!
+Gratulacje!
+Epizod na medal!
+Wszystkie pióra!
+Masz już maksymalny orli wynik w tym epizodzie!
+Zbierz wszystkie gwiazdki na tej stronie, aby otworzyć poziom bonusowy!
+Zbierz wszystkie gwiazdki w tym epizodzie, aby otworzyć poziom bonusowy!
+Zbierz wszystkie pióra w tym epizodzie, aby otworzyć poziom bonusowy!
+Orli rekord:
+Orli wynik:
+Szukasz wyzwania? Wejdź do DANGER ZONE! 30 odlotowych poziomów!
+Nie masz czasu na 3 gwiazdki? Odblokuj od razu część 2 Beak Impact!
+Zdobyto kosmiczne orły!
+Zdobyto kosmiczne orły i dopalacze!
+Zdobądź 3 gwiazdki na wszystkich poziomach części 1 Beak Impact, aby odblokować część 2!
+Albo odblokuj część 2 od razu i zagraj w 20 kolejnych poziomów!
+Kosmiczne jajo
+Stado ptaków
+Nadmuchiwacz świń
+Kosmiczny orzeł
+Problem?
+Użyj
+Na pewno chcesz przegapić tę wyjątkową ofertę?
+Nadmuchaj kilka kosmicznych świń!
+Wypuść stado!
+Uwolnij czarną dziurę!
+OTWARTE
+Nie masz czasu na 3 gwiazdki? Odblokuj TERAZ wszystkie poziomy lustrzanego świata!
+Misje dnia
+Aby odblokować poziom $LEVEL_NR w Brass Hogs:
+Następna nagroda:
+Ukończone misje:
+Wykonuj misje, aby odblokować!
+Danger Zone odblokowana!
+Cały lustrzany świat odblokowany!
+Możesz teraz wejść do lustrzanego świata i zagrać w jeszcze trudniejsze wersje poziomów, które masz ukończone z trzema gwiazdkami!
+Wykonuj misje dnia, aby odblokować poziomy Brass Hogs!
+Wykonuj misje dnia!
+Wykonuj misje dnia, aby zdobywać kosmiczne orły!
+Każdego dnia czekają na ciebie 3 misje
+Usunąć tę misję? Nową dostaniesz za 30 minut.
+Zdobądź 3 gwiazdki na tym samym poziomie, aby odblokować jego lustrzaną wersję!
+Znajdź inny wymiar!
+Ukończ samouczki dopalaczy w sklepie!
+Ukończ poziom $LEVEL_NR w $EPISODE_NAME
+Ukończ poziom $LEVEL_NR w $EPISODE_NAME w lustrzanym świecie!
+Zdobądź 3 gwiazdki na poziomie $LEVEL_NR w $EPISODE_NAME
+3 gwiazdki na lustrzanym poziomie $LEVEL_NR w $EPISODE_NAME!
+Pokonaj bossa w $EPISODE_NAME
+Zdobądź pióro na poziomie $LEVEL_NR w $EPISODE_NAME
+Ukończ wszystkie poziomy w $EPISODE_NAME
+3 gwiazdki na każdym poziomie w $EPISODE_NAME
+Pobij swój wynik na poziomie $LEVEL_NR w $EPISODE_NAME
+Pobij wynik na lustrzanym poziomie $LEVEL_NR w $EPISODE_NAME!
+Znajdź $BONUS_LEVEL_NAME w $EPISODE_NAME
+Zniszcz:
+Rozbij:
+Wysadź:
+Zanurkuj:
+Zamroź:
+Zmutuj:
+Aktywuj:
+drewnianych bloków
+szklanych bloków
+kamiennych bloków
+bloków
+świń
+butli z gazem
+kryształowych planet
+popcornów
+razy
+Odbierz
+Twoja nagroda dnia!
+Lustrzany świat jest zbyt ponury? Rozjaśnij go! (Gra może też działać płynniej)
+Sonda New Horizons zbliża się do Plutona
+Sonda New Horizons dotarła do Plutona
+Pomóż Plutonowi znów zostać planetą!
+Dzięki za przywrócenie Plutona do Układu Słonecznego!
+Głosy na Plutona:
+Więcej
+Stuknij dla Plutona!
+Głosuj na Plutona
+Wyniki
+D
+G
+M
+S
+Pluton osiągnięty
+Witamy:
+MERKURY
+WENUS
+ZIEMIA
+KSIĘŻYC
+MARS
+PAS PLANETOID
+SATURN
+JOWISZ
+URAN
+NEPTUN
+PLUTON
+EUROPA
+KOMETA
+Chcesz wiedzieć więcej? Temat: %
+Aby odblokować, zagraj: %
+Na Merkurym temperatury wahają się od siarczystego mrozu po palący żar
+Merkury ma zmarszczki długie na setki kilometrów
+Merkury to najmniejsza planeta Układu Słonecznego, położona najbliżej Słońca
+Merkury, tak jak Ziemia, ma pole magnetyczne, a Mars i Wenus nie
+Na Merkurym są miejsca, których Słońce nigdy nie ogrzewa
+Wenus to najgorętsza planeta naszego Układu Słonecznego
+Wenus jest tylko trochę mniejsza od Ziemi
+Wenus to najjaśniejsza planeta Układu Słonecznego - widać ją nawet w dzień
+Wenus jest pokryta chmurami i padają na niej niezwykle żrące kwaśne deszcze
+Ciśnienie na Wenus jest takie jak kilometr pod powierzchnią oceanu
+Ziemia to jedyne znane miejsce, w którym istnieje życie
+70 procent powierzchni Ziemi pokrywa woda
+Bez ruchu płyt tektonicznych Ziemia by się przegrzała
+Gdyby Słońce było wielkości drzwi, Ziemia byłaby wielkości monety
+Ziemia ma silne pole magnetyczne. Chroni nas ono przed wiatrem słonecznym
+Pierwszym człowiekiem, który stanął na Księżycu, był Neil Armstrong
+Astronauci mogą wrócić na Księżyc, aby zbudować tam stałą stację
+Na Księżycu nie słychać dźwięków, bo nie ma on atmosfery
+Przypływy i odpływy na Ziemi powoduje Księżyc
+Na Księżycu dorosły waży tyle, co trzyletnie dziecko na Ziemi
+Fobos i Deimos, księżyce Marsa, przypominają kształtem ziemniaki
+Na Marsie pod powierzchnią jest woda w postaci lodu
+Z Marsa Słońce wydaje się o połowę mniejsze niż z Ziemi
+Na Marsie jest najwyższa góra Układu Słonecznego - Olympus Mons
+Obecnie na powierzchni Marsa nie może istnieć życie, jakie znamy
+W Pasie Planetoid są miliardy planetoid
+Planetoidy to skaliste, pozbawione powietrza obiekty, za małe, by nazwać je planetami
+Większość planetoid tworzy ogromny pierścień między Marsem a Jowiszem
+Ceres, dawniej uważana za planetoidę, jest dziś planetą karłowatą
+Wszystkie planetoidy razem utworzyłyby kulę mniejszą od Księżyca
+Grawitacja na Jowiszu jest około dwa i pół raza większa niż na Ziemi
+Wielka Czerwona Plama na Jowiszu to potężna burza, która trwa od prawie 350 lat
+Dzień na Jowiszu trwa tylko 9 godzin i 55 minut
+Ganimedes, księżyc Jowisza, jest większy od Merkurego
+Jowisz to największa i najcięższa planeta Układu Słonecznego
+Na Europie jest więcej wody niż na Ziemi
+Europa to pokryty lodem księżyc krążący wokół Jowisza
+Dzień na Europie trwa około 3,5 ziemskiego dnia
+Europa ma bardzo rzadką atmosferę z tlenu - zbyt rzadką, by nią oddychać
+Dzięki oceanom Europa to jedno z miejsc, gdzie najłatwiej może istnieć życie
+Pierścienie Saturna składają się głównie z brył lodu
+Saturn ma mniejszą gęstość niż woda. Mógłby po niej pływać!
+Saturn jest tak wielki, że zmieściłoby się w nim ponad 760 Ziem
+Saturn ma 53 księżyce i mniejsze księżyczki - wszystkie zamarznięte
+Astronomowie sądzą, że na Tytanie, księżycu Saturna, może istnieć życie
+Uran obraca się na leżąco, czyli na boku
+Uran był pierwszą planetą odkrytą za pomocą teleskopu, w 1781 roku
+Uran to jeden z dwóch lodowych olbrzymów i ma 27 znanych księżyców
+Uran okrąża Słońce raz na 84 ziemskie lata
+Astronomowie sądzą, że Uran przechylił się po zderzeniu z wielkim obiektem
+Powierzchnia Neptuna jest jak galareta. Zapadlibyśmy się w nią
+Wiatry na Neptunie są cztery razy silniejsze niż każdy huragan na Ziemi
+Neptuna odwiedzono tylko raz - w 1989 roku zrobił to Voyager 2
+Najzimniejsze miejsce w Układzie Słonecznym to Tryton, księżyc Neptuna. Brrr
+Neptuna odkryto dzięki obliczeniom, a nie obserwacjom
+Pluton jest mniejszy od ziemskiego Księżyca
+Grawitacja Charona, księżyca Plutona, wpływa na jego orbitę - to układ podwójny
+Nazwę Plutonowi nadała jedenastoletnia uczennica z Oksfordu w Anglii
+W 2006 roku uznano, że Pluton nie jest planetą, lecz planetą karłowatą
+Bliżej Słońca Pluton ma atmosferę. Gdy się oddala, ona zamarza
+Warkocz komety zawsze jest skierowany od Słońca
+Komety pochodzą z dwóch miejsc: z Pasa Kuipera i Obłoku Oorta
+Kometę Halleya widać tylko raz na 76 lat. Nie przegap jej następnym razem!
+Blisko Słońca kometa traci masę i w końcu się rozpada
+Orbity komet są zwykle eliptyczne
+Międzynarodowa Stacja Kosmiczna (ISS): laboratorium, obserwatorium i fabryka w kosmosie
+ISS to kosmiczny port dla przyszłych misji na Księżyc, Marsa i dalej
+Stacja kosmiczna jest wielkości boiska piłkarskiego
+Satelita to obiekt, który krąży wokół innego obiektu
+Na pokładzie ISS było już 180 osób
+New Horizons od lata 2015 roku przez pięć miesięcy będzie badać Plutona i jego księżyce
+New Horizons leci 100 razy szybciej niż samolot pasażerski
+Potem New Horizons poleci do Pasa Kuipera badać małe lodowe światy
+Lot na Plutona to prawie tyle, co 32 podróże między Ziemią a Słońcem
+New Horizons wykorzysta grawitację Plutona, by rozpędzić się w stronę Pasa Kuipera

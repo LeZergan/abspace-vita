@@ -1,0 +1,198 @@
+Level geschafft!
+Level verloren!
+Punkte
+Rekord
+Willst du das Spiel wirklich beenden?
+Beak Impact Teil 2 freigeschaltet!
+Möchtest du die ganze Geschichte sehen?
+Möchtest du die Lizenzvereinbarung lesen?
+Möchtest du die Datenschutzerklärung lesen?
+Möchtest du mehr über den Schutz der Meere und die OceanElders erfahren?
+Teil 1 perfekt!
+Teil 2 perfekt!
+Teil 1: alle Federn!
+Teil 2: alle Federn!
+Du hast in diesem Teil der Episode die höchste Adlerwertung erreicht!
+Rekord
+Rekord mit Power-up
+Totale Zerstörung - drei Sterne in allen Levels!
+Glückwunsch, du hast alle Episoden geschafft!\nHol dir jetzt drei goldene Sterne und die höchste Adlerwertung in allen Levels!
+Glückwunsch, du hast alle Episoden geschafft!\nHol dir jetzt drei goldene Sterne in allen Levels!
+Glückwunsch!
+Episode perfekt!
+Alle Federn!
+Du hast in dieser Episode die höchste Adlerwertung erreicht!
+Sammle alle Sterne auf dieser Seite, um das Bonuslevel zu öffnen!
+Sammle alle Sterne dieser Episode, um das Bonuslevel zu öffnen!
+Sammle alle Federn dieser Episode, um das Bonuslevel zu öffnen!
+Adler-Rekord:
+Adler-Punkte:
+Lust auf eine echte Herausforderung? Ab in die DANGER ZONE! 30 irre Levels!
+Keine Zeit für drei Sterne? Schalte Beak Impact Teil 2 sofort frei!
+Weltraumadler erhalten!
+Weltraumadler und Power-ups erhalten!
+Hol dir 3 Sterne in allen Levels von Beak Impact Teil 1, um Teil 2 freizuschalten!
+Oder schalte Teil 2 sofort frei und spiele 20 weitere Levels!
+Weltraum-Ei
+Vogelschwarm
+Schweinepumpe
+Weltraumadler
+Festgefahren?
+Los!
+Willst du dir dieses einmalige Angebot wirklich entgehen lassen?
+Puste ein paar Weltraumschweine auf!
+Lass den Schwarm los!
+Entfessle ein schwarzes Loch!
+OFFEN
+Keine Zeit für drei Sterne? Schalte JETZT alle Levels der Spiegelwelt frei!
+Tagesmissionen
+Für Brass-Hogs-Level $LEVEL_NR:
+Nächste Belohnung:
+Missionen erledigt:
+Erledige Missionen zum Freischalten!
+Danger Zone freigeschaltet!
+Die ganze Spiegelwelt ist freigeschaltet!
+Du kannst jetzt die Spiegelwelt betreten und besonders knifflige Versionen aller Levels spielen, die du mit drei Sternen geschafft hast!
+Erledige Tagesmissionen und schalte Brass-Hogs-Levels frei!
+Erledige Tagesmissionen!
+Erledige Tagesmissionen und hol dir Weltraumadler!
+Jeden Tag warten 3 Missionen auf dich
+Diese Mission löschen? In 30 Minuten bekommst du eine neue.
+Hol dir 3 Sterne im passenden Level, um die Spiegelwelt-Version freizuschalten!
+Finde eine andere Dimension!
+Spiele alle Power-up-Tutorials im Shop!
+Schaffe Level $LEVEL_NR von $EPISODE_NAME
+Schaffe Level $LEVEL_NR von $EPISODE_NAME in der Spiegelwelt!
+Hol dir 3 Sterne in Level $LEVEL_NR von $EPISODE_NAME
+3 Sterne in Spiegel-Level $LEVEL_NR von $EPISODE_NAME!
+Besiege den Boss in $EPISODE_NAME
+Hol dir die Feder in Level $LEVEL_NR von $EPISODE_NAME
+Schaffe alle Levels in $EPISODE_NAME
+Hol dir drei Sterne in allen Levels von $EPISODE_NAME
+Schlage deinen Rekord in Level $LEVEL_NR von $EPISODE_NAME
+Neuer Rekord in Spiegel-Level $LEVEL_NR von $EPISODE_NAME!
+Finde $BONUS_LEVEL_NAME in $EPISODE_NAME
+Zerstöre
+Erledige
+Sprenge
+Tauche
+Friere ein:
+Verwandle
+Aktiviere
+Holzblöcke
+Glasblöcke
+Steinblöcke
+Blöcke
+Schweine
+Gasflaschen
+Kristallplaneten
+Popcorn
+Mal
+Abholen
+Deine Tagesbelohnung!
+Ist dir die Spiegelwelt zu düster? Mach sie heller! (Läuft auf manchen Geräten auch flüssiger)
+Die Raumsonde New Horizons nähert sich Pluto
+New Horizons hat Pluto erreicht
+Hilf Pluto, wieder ein Planet zu werden!
+Danke, dass du Pluto ins Sonnensystem zurückgeholt hast!
+Stimmen für Pluto:
+Mehr erfahren
+Tippe für Pluto!
+Stimme für Pluto
+Ergebnis
+T
+H
+M
+S
+Pluto erreicht
+Willkommen bei
+MERKUR
+VENUS
+ERDE
+MOND
+MARS
+ASTEROIDEN-GÜRTEL
+SATURN
+JUPITER
+URANUS
+NEPTUN
+PLUTO
+EUROPA
+KOMET
+Mehr erfahren? Thema: %
+Spiele % und schalte diese Info frei!
+Auf dem Merkur reichen die Temperaturen von eisiger Kälte bis zu sengender Hitze
+Der Merkur hat Falten, die Hunderte Kilometer lang sind
+Der Merkur ist der kleinste Planet im Sonnensystem und der Sonne am nächsten
+Wie die Erde hat der Merkur ein Magnetfeld, Mars und Venus dagegen nicht
+Manche Gebiete auf dem Merkur werden nie von der Sonne erwärmt
+Die Venus ist der heisseste Planet in unserem Sonnensystem
+Die Venus ist nur ein wenig kleiner als die Erde
+Die Venus ist der hellste Planet im Sonnensystem und sogar am Taghimmel zu sehen
+Die Venus ist von Wolken bedeckt und hat extrem ätzenden sauren Regen
+Der Druck auf der Venus ist so hoch wie einen Kilometer tief im Ozean
+Die Erde ist der einzige bekannte Ort mit Leben
+70 Prozent der Erdoberfläche sind von Wasser bedeckt
+Ohne Plattentektonik würde die Erde überhitzen
+Wäre die Sonne so gross wie eine Haustür, wäre die Erde so gross wie eine Münze
+Die Erde hat ein starkes Magnetfeld. Es schützt uns vor dem Sonnenwind
+Der erste Mensch auf dem Mond war Neil Armstrong
+Vielleicht kehren Astronauten zum Mond zurück, um dort eine feste Station zu bauen
+Auf dem Mond gibt es keine Geräusche, weil er keine Atmosphäre hat
+Ebbe und Flut auf der Erde werden vom Mond verursacht
+Auf dem Mond wiegt ein Erwachsener so viel wie ein dreijähriges Kind auf der Erde
+Phobos und Deimos, die Monde des Mars, sind ungefähr wie Kartoffeln geformt
+Auf dem Mars gibt es unter der Oberfläche Wasser in Form von Eis
+Vom Mars aus wirkt die Sonne etwa halb so gross wie von der Erde aus
+Auf dem Mars steht der höchste Berg unseres Sonnensystems: Olympus Mons
+Leben, wie wir es kennen, ist auf der Marsoberfläche derzeit nicht möglich
+Der Asteroidengürtel enthält Milliarden und Abermilliarden Asteroiden
+Asteroiden sind kleine Felsbrocken ohne Luft, zu klein, um Planeten zu heissen
+Die meisten Asteroiden liegen in einem riesigen Ring zwischen Mars und Jupiter
+Ceres galt früher als Asteroid und zählt heute zu den Zwergplaneten
+Alle Asteroiden zusammen ergäben eine Kugel, die kleiner als der Mond ist
+Die Schwerkraft auf dem Jupiter ist etwa zweieinhalbmal so stark wie auf der Erde
+Der Grosse Rote Fleck auf dem Jupiter ist ein Riesensturm, der seit fast 350 Jahren tobt
+Ein Tag auf dem Jupiter dauert nur 9 Stunden und 55 Minuten
+Der Jupitermond Ganymed ist grösser als der Merkur
+Der Jupiter ist der grösste und schwerste Planet im Sonnensystem
+Auf Europa gibt es mehr Wasser als auf der Erde
+Europa ist ein eisbedeckter Mond, der den Jupiter umkreist
+Ein Tag auf Europa dauert etwa 3,5 Erdentage
+Europa hat eine extrem dünne Sauerstoffatmosphäre - viel zu dünn zum Atmen
+Wegen seiner Ozeane könnte es auf Europa am ehesten Leben geben
+Die Ringe des Saturn bestehen vor allem aus Eisbrocken
+Der Saturn ist weniger dicht als Wasser. Er würde glatt schwimmen!
+Der Saturn ist so riesig, dass mehr als 760 Erden hineinpassen würden
+Der Saturn hat 53 Monde und kleinere Möndchen - alle sind gefroren
+Astronomen halten es für möglich, dass es auf dem Saturnmond Titan Leben gibt
+Der Uranus dreht sich liegend, also auf der Seite
+Der Uranus wurde 1781 als erster Planet mit einem Teleskop entdeckt
+Der Uranus ist einer der zwei Eisriesen und hat 27 bekannte Monde
+Der Uranus umrundet die Sonne einmal in 84 Erdenjahren
+Astronomen glauben, dass der Uranus nach einem grossen Zusammenstoss gekippt ist
+Die Oberfläche des Neptun ist wie Pudding. Wir würden darin versinken
+Die Winde auf dem Neptun sind viermal so stark wie jeder Orkan auf der Erde
+Der Neptun wurde erst einmal besucht - 1989 von Voyager 2
+Der kälteste Ort im Sonnensystem ist der Neptunmond Triton. Brrr
+Der Neptun wurde durch Berechnungen entdeckt, nicht durch Beobachtung
+Pluto ist kleiner als der Mond der Erde
+Plutos Mond Charon beeinflusst mit seiner Schwerkraft Plutos Bahn - ein Doppelsystem
+Eine elfjährige Schülerin aus Oxford in England gab Pluto seinen Namen
+Pluto wurde 2006 vom Planeten zum Zwergplaneten herabgestuft
+In Sonnennähe hat Pluto eine Atmosphäre. Weiter weg gefriert sie
+Der Schweif eines Kometen zeigt immer von der Sonne weg
+Kometen stammen aus dem Kuipergürtel oder der Oortschen Wolke
+Der Halleysche Komet kommt nur alle 76 Jahre. Verpass ihn nächstes Mal nicht!
+Nahe der Sonne verliert ein Komet Masse und bricht irgendwann auseinander
+Kometenbahnen sind meist elliptisch
+Die Internationale Raumstation (ISS): Labor, Sternwarte und Fabrik im All
+Die ISS ist ein Hafen für mögliche Missionen zum Mond, zum Mars und weiter
+Die Raumstation ist so gross wie ein Fussballfeld
+Ein Satellit ist ein Objekt, das ein anderes Objekt umkreist
+Auf der ISS waren schon 180 Menschen
+New Horizons erforscht Pluto und seine Monde ab Sommer 2015 fünf Monate lang
+New Horizons ist 100-mal schneller als ein Düsenflugzeug
+Danach fliegt New Horizons zu eisigen Miniwelten im Kuipergürtel
+Der Weg zum Pluto entspricht fast 32 Reisen von der Erde zur Sonne
+New Horizons nutzt Plutos Schwerkraft als Schwung für den Flug zum Kuipergürtel

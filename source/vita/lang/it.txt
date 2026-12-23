@@ -1,0 +1,198 @@
+Livello vinto!
+Livello fallito!
+Punti
+Record
+Vuoi davvero uscire dal gioco?
+Beak Impact parte 2 sbloccata!
+Vuoi vedere tutta la storia?
+Vuoi leggere il contratto di licenza?
+Vuoi leggere l'informativa sulla privacy?
+Vuoi saperne di più sulla tutela degli oceani e sugli OceanElders?
+Parte 1 perfetta!
+Parte 2 perfetta!
+Parte 1 piumata!
+Parte 2 piumata!
+Hai raggiunto il punteggio aquila massimo in questa parte dell'episodio!
+Record
+Record con bonus
+Distruzione totale - tre stelle in tutti i livelli!
+Complimenti, hai completato tutti gli episodi!\nOra prova a ottenere tre stelle d'oro e il punteggio aquila massimo in tutti i livelli!
+Complimenti, hai completato tutti gli episodi!\nOra prova a ottenere tre stelle d'oro in tutti i livelli!
+Complimenti!
+Episodio perfetto!
+Tutte le piume!
+Hai raggiunto il punteggio aquila massimo in questo episodio!
+Raccogli tutte le stelle di questa pagina per aprire il livello bonus!
+Raccogli tutte le stelle di questo episodio per aprire il livello bonus!
+Raccogli tutte le piume di questo episodio per aprire il livello bonus!
+Record aquila:
+Punti aquila:
+Cerchi una vera sfida? Entra nella DANGER ZONE! 30 livelli pazzeschi!
+Non hai tempo per le 3 stelle? Sblocca subito la parte 2 di Beak Impact!
+Aquile spaziali ottenute!
+Aquile spaziali e bonus ottenuti!
+Ottieni 3 stelle in tutti i livelli della parte 1 di Beak Impact per sbloccare la parte 2!
+Oppure sblocca subito la parte 2 e divertiti con altri 20 livelli!
+Uovo spaziale
+Stormo di uccelli
+Gonfiamaiali
+Aquila spaziale
+Bloccato?
+Usa
+Vuoi davvero perderti questa offerta unica?
+Gonfia qualche maiale spaziale!
+Libera lo stormo!
+Scatena un buco nero!
+SBLOCCATO
+Non hai tempo per le 3 stelle? Sblocca ORA tutti i livelli del mondo specchio!
+Missioni del giorno
+Per sbloccare il livello $LEVEL_NR di Brass Hogs:
+Prossimo premio:
+Missioni compiute:
+Completa le missioni per sbloccare!
+Danger Zone sbloccata!
+Tutto il mondo specchio è sbloccato!
+Ora puoi entrare nel mondo specchio e giocare versioni ancora più difficili dei livelli che hai completato con tre stelle!
+Completa le missioni del giorno per sbloccare i livelli di Brass Hogs!
+Completa le missioni del giorno!
+Completa le missioni del giorno per ottenere aquile spaziali!
+Avrai 3 missioni da completare al giorno
+Eliminare questa missione? Ne avrai una nuova tra 30 minuti.
+Ottieni 3 stelle nel livello corrispondente per sbloccare la versione del mondo specchio!
+Trova un'altra dimensione!
+Finisci i tutorial dei bonus nel negozio!
+Completa il livello $LEVEL_NR di $EPISODE_NAME
+Completa il livello $LEVEL_NR di $EPISODE_NAME nel mondo specchio!
+Ottieni 3 stelle nel livello $LEVEL_NR di $EPISODE_NAME
+3 stelle nel livello specchio $LEVEL_NR di $EPISODE_NAME!
+Sconfiggi il boss di $EPISODE_NAME
+Ottieni la piuma del livello $LEVEL_NR di $EPISODE_NAME
+Completa tutti i livelli di $EPISODE_NAME
+Ottieni tre stelle in tutti i livelli di $EPISODE_NAME
+Batti il tuo punteggio nel livello $LEVEL_NR di $EPISODE_NAME
+Batti il record nel livello specchio $LEVEL_NR di $EPISODE_NAME!
+Trova $BONUS_LEVEL_NAME in $EPISODE_NAME
+Distruggi
+Scoppia
+Fai saltare
+Tuffati
+Congela
+Trasforma
+Attiva
+blocchi di legno
+blocchi di vetro
+blocchi di pietra
+blocchi
+maiali
+bombole di gas
+pianeti di cristallo
+popcorn
+volte
+Ritira
+Il tuo premio del giorno!
+Il mondo specchio è troppo cupo? Rendilo più luminoso! (Può anche migliorare le prestazioni)
+La sonda New Horizons si avvicina a Plutone
+New Horizons ha raggiunto Plutone
+Aiuta Plutone a tornare un pianeta!
+Grazie per aver riportato Plutone nel Sistema solare!
+Voti totali per Plutone:
+Scopri di più
+Tocca per Plutone!
+Vota per Plutone
+Risultati
+G
+H
+M
+S
+Plutone raggiunto
+Sei su
+MERCURIO
+VENERE
+TERRA
+LUNA
+MARTE
+FASCIA DEGLI ASTEROIDI
+SATURNO
+GIOVE
+URANO
+NETTUNO
+PLUTONE
+EUROPA
+COMETA
+Vuoi saperne di più? Argomento: %
+Per sbloccare, gioca: %
+Su Mercurio le temperature vanno dal gelo polare al caldo rovente
+Mercurio ha rughe lunghe centinaia di chilometri
+Mercurio è il pianeta più piccolo del Sistema solare e il più vicino al Sole
+Come la Terra, Mercurio ha un campo magnetico, mentre Marte e Venere no
+Ci sono zone di Mercurio che il Sole non riscalda mai
+Venere è il pianeta più caldo del nostro Sistema solare
+Venere è solo un po' più piccola della Terra
+Venere è il pianeta più luminoso del Sistema solare e si vede anche di giorno
+Venere è coperta di nubi e le sue piogge acide sono estremamente corrosive
+La pressione su Venere è la stessa che c'è un chilometro sotto l'oceano
+La Terra è l'unico luogo conosciuto che ospita la vita
+Il 70 per cento della superficie della Terra è coperto d'acqua
+Senza la tettonica a placche, la Terra si surriscalderebbe
+Se il Sole fosse grande come una porta, la Terra sarebbe grande come una monetina
+La Terra ha un potente campo magnetico che ci protegge dal vento solare
+La prima persona a camminare sulla Luna fu Neil Armstrong
+Forse gli astronauti torneranno sulla Luna per costruirvi una stazione permanente
+Sulla Luna non c'è alcun suono perché non ha atmosfera
+Le maree sulla Terra sono causate dalla Luna
+Sulla Luna un adulto pesa quanto un bambino di tre anni sulla Terra
+Fobos e Deimos, le lune di Marte, hanno più o meno la forma di patate
+Su Marte c'è acqua sotto forma di ghiaccio nel sottosuolo
+Da Marte il Sole sembra grande circa la metà che dalla Terra
+Marte ha la montagna più alta del Sistema solare: il Monte Olimpo
+Oggi la superficie di Marte non può ospitare la vita come la conosciamo
+La fascia degli asteroidi contiene miliardi e miliardi di asteroidi
+Gli asteroidi sono piccole rocce senz'aria, troppo piccole per essere pianeti
+La maggior parte degli asteroidi forma un enorme anello tra Marte e Giove
+Cerere, un tempo ritenuto un asteroide, oggi è considerato un pianeta nano
+Tutti gli asteroidi insieme formerebbero una palla più piccola della Luna
+La gravità su Giove è circa due volte e mezzo quella della Terra
+La Grande Macchia Rossa di Giove è un'enorme tempesta che dura da quasi 350 anni
+Un giorno su Giove dura solo 9 ore e 55 minuti
+Ganimede, una luna di Giove, è più grande di Mercurio
+Giove è il pianeta più grande e massiccio del Sistema solare
+Su Europa c'è più acqua che sulla Terra
+Europa è una luna coperta di ghiaccio che gira intorno a Giove
+Un giorno su Europa dura circa 3,5 giorni terrestri
+Europa ha un'atmosfera di ossigeno sottilissima, troppo per poter respirare
+Grazie ai suoi oceani, Europa è uno dei luoghi dove è più probabile trovare la vita
+Gli anelli di Saturno sono fatti soprattutto di pezzi di ghiaccio
+Saturno è meno denso dell'acqua. Potrebbe galleggiare!
+Saturno è così grande che potrebbe contenere più di 760 Terre
+Saturno ha 53 lune e altre più piccole, tutte ghiacciate
+Gli astronomi pensano che Titano, una luna di Saturno, possa ospitare la vita
+Urano ruota in orizzontale, cioè sdraiato su un fianco
+Urano fu il primo pianeta scoperto con un telescopio, nel 1781
+Urano è uno dei due giganti di ghiaccio e ha 27 lune conosciute
+Urano compie un giro intorno al Sole ogni 84 anni terrestri
+Secondo gli astronomi, Urano si è inclinato dopo lo scontro con un corpo enorme
+La superficie di Nettuno è come gelatina. Ci sprofonderemmo dentro
+I venti di Nettuno sono quattro volte più forti di qualsiasi uragano sulla Terra
+Nettuno è stato visitato una volta sola - dalla Voyager 2 nel 1989
+Il luogo più freddo del Sistema solare è Tritone, una luna di Nettuno. Brrr
+Nettuno fu scoperto grazie ai calcoli matematici e non all'osservazione
+Plutone è più piccolo della Luna
+La gravità di Caronte, la luna di Plutone, influisce sulla sua orbita: è un sistema doppio
+Fu una scolara di undici anni di Oxford, in Inghilterra, a dare il nome a Plutone
+Nel 2006 Plutone è passato da pianeta a pianeta nano
+Vicino al Sole Plutone ha un'atmosfera. Quando si allontana, si congela
+La coda di una cometa punta sempre lontano dal Sole
+Le comete vengono da due luoghi: la fascia di Kuiper e la nube di Oort
+La cometa di Halley si vede solo ogni 76 anni. Non perderla la prossima volta!
+Avvicinandosi al Sole, una cometa perde massa e alla fine si spezza
+Le orbite delle comete sono di solito ellittiche
+La Stazione spaziale internazionale (ISS): laboratorio, osservatorio e fabbrica nello spazio
+La ISS è un porto spaziale per future missioni sulla Luna, su Marte e oltre
+La stazione spaziale è grande quanto un campo da calcio
+Un satellite è un oggetto che gira intorno a un altro oggetto
+A bordo della ISS sono già state 180 persone
+New Horizons studierà Plutone e le sue lune per cinque mesi dall'estate 2015
+New Horizons è 100 volte più veloce di un aereo di linea
+Poi New Horizons andrà nella fascia di Kuiper a studiare piccoli mondi ghiacciati
+Andare su Plutone equivale a quasi 32 viaggi tra la Terra e il Sole
+New Horizons userà la gravità di Plutone per darsi slancio verso la fascia di Kuiper

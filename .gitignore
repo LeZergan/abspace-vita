@@ -1,0 +1,17 @@
+build/*
+build*/
+cmake-build-*/
+.DS_Store
+.idea/
+lib/libc_bridge/out/
+lib/libc_bridge/stubs/
+lib/vitagl/libvitaGL.a
+lib/vitagl/source/**/*.o
+apk/
+.analysis/
+gxp/
+*.vpk
+*.log
+*.tmp
+lib/vitagl/samples/
+.vitagl_flags.tmp
